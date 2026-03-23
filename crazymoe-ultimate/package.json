@@ -1,0 +1,13 @@
+{
+  "name": "crazymoe-scanner",
+  "version": "3.0.0",
+  "description": "CrazyMoe warehouse product scanner with server-side lookup",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.cjs tests/*.test.mjs",
+    "check": "node --check netlify/functions/lookup.js netlify/functions/scrape.js netlify/functions/vision-ocr.js"
+  }
+}
